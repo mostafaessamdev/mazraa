@@ -167,9 +167,14 @@ const todayISO=new Date().toISOString().slice(0,10);
 function seed(){
   return {
     chicks:500, chickPrice:7, start:'2026-12-01',
-    feedBags:0, bagPrice:540, feedKg:25,
-    deaths:0, otherCost:1200,
-    log:[], sold:null
+    feedBags:44, bagPrice:540, feedKg:25,
+    deaths:11, otherCost:1200,
+    log:[
+      {date:'2026-12-21',feed:12,deaths:2,live:489},
+      {date:'2026-12-20',feed:11,deaths:3,live:491},
+      {date:'2026-12-19',feed:11,deaths:2,live:494},
+      {date:'2026-12-18',feed:10,deaths:4,live:496}
+    ], sold:null
   };
 }
 let state=load();
